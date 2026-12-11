@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Atmora
+Comment=A KDE application
+GenericName=Atmora
+Exec=atmora %u
+Icon=com.cherryyeti.atmora
+Type=Application
+Terminal=false
+Categories=Qt;KDE;Utility;
+MimeType=x-scheme-handler/nxm;x-scheme-handler/atmora;

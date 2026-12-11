@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "atmora"
+version = "0.1.0"
+description = "A Mod Organizer 2 style mod manager for Skyrim"
+license = "GPL-3.0-or-later"
+requires-python = ">=3.11"
+# PySide6 and Kirigami (a C++ QML module) come from the system, so they
+# are not pip dependencies.
+dependencies = []
+
+[project.scripts]
+atmora = "atmora.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+atmora = ["qml/*.qml", "locale/*/LC_MESSAGES/*.mo"]

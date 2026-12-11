@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component type="desktop-application">
+  <id>com.cherryyeti.atmora</id>
+  <launchable type="desktop-id">com.cherryyeti.atmora.desktop</launchable>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Atmora</name>
+  <summary>A KDE application</summary>
+  <description>
+    <p>Atmora is a Kirigami application written in C++ and QML.</p>
+  </description>
+  <developer id="com.cherryyeti">
+    <name>Jason Javandel</name>
+  </developer>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.1.0" date="2026-10-13"/>
+  </releases>
+</component>

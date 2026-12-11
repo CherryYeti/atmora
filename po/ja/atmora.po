@@ -1,0 +1,2328 @@
+# Japanese translations for atmora package.
+# Copyright (C) 2026 THE atmora'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the atmora package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: atmora\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-24 18:35-0700\n"
+"PO-Revision-Date: 2026-10-16 13:09-0700\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: src/atmora/qml/BackupsDialog.qml:15
+#, fuzzy, kde-format
+msgctxt "@title:window"
+msgid "Backups"
+msgstr "戻る"
+
+#: src/atmora/qml/BackupsDialog.qml:26
+#, kde-format
+msgid "A backup keeps the mod list (which mods are enabled, and their priorities) and the plugin load order. Restoring one first backs up the current state."
+msgstr ""
+
+#: src/atmora/qml/BackupsDialog.qml:29
+#, kde-format
+msgctxt "@action:button"
+msgid "Back Up Now"
+msgstr ""
+
+#: src/atmora/qml/BackupsDialog.qml:54
+#, fuzzy, kde-format
+msgid "No backups yet"
+msgstr "ダウンロードはまだありません"
+
+#: src/atmora/qml/BackupsDialog.qml:73
+#, kde-format
+msgctxt "@info"
+msgid "%1 mods, %2 plugins"
+msgstr ""
+
+#: src/atmora/qml/BackupsDialog.qml:77
+#, kde-format
+msgctxt "@action:button"
+msgid "Restore"
+msgstr ""
+
+#: src/atmora/qml/BackupsDialog.qml:89
+#, kde-format
+msgctxt "@action:button"
+msgid "Delete Backup"
+msgstr ""
+
+#: src/atmora/qml/ExecutablesDialog.qml:25
+#, kde-format
+msgctxt "@title:window"
+msgid "Executables"
+msgstr ""
+
+#: src/atmora/qml/ExecutablesDialog.qml:54
+#, kde-format
+msgid "No executables yet"
+msgstr ""
+
+#: src/atmora/qml/ExecutablesDialog.qml:69
+#, kde-format
+msgctxt "@action:button"
+msgid "New"
+msgstr ""
+
+#: src/atmora/qml/ExecutablesDialog.qml:74
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove"
+msgstr ""
+
+#: src/atmora/qml/ExecutablesDialog.qml:91
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Title:"
+msgstr ""
+
+#: src/atmora/qml/ExecutablesDialog.qml:92
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "e.g. SSEEdit"
+msgstr ""
+
+#: src/atmora/qml/ExecutablesDialog.qml:95
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Program:"
+msgstr ""
+
+#: src/atmora/qml/ExecutablesDialog.qml:99
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "A path, or relative to the game folder"
+msgstr ""
+
+#: src/atmora/qml/ExecutablesDialog.qml:103
+#: src/atmora/qml/ExecutablesDialog.qml:129 src/atmora/qml/Onboarding.qml:203
+#: src/atmora/qml/Onboarding.qml:444
+#, kde-format
+msgctxt "@action:button"
+msgid "Browse…"
+msgstr "参照…"
+
+#: src/atmora/qml/ExecutablesDialog.qml:117
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Arguments:"
+msgstr ""
+
+#: src/atmora/qml/ExecutablesDialog.qml:118
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "e.g. -quickautoclean"
+msgstr ""
+
+#: src/atmora/qml/ExecutablesDialog.qml:121
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Working folder:"
+msgstr ""
+
+#: src/atmora/qml/ExecutablesDialog.qml:125
+#, fuzzy, kde-format
+msgctxt "@info:placeholder"
+msgid "Default: the game folder"
+msgstr "Skyrim のゲームフォルダーを選択"
+
+#: src/atmora/qml/ExecutablesDialog.qml:143
+#, kde-format
+msgid "Programs in a mod run from the mounted game folder, so they see every enabled mod; what they create goes to Overwrite. Pick one with Run, which mounts the mods first."
+msgstr ""
+
+#: src/atmora/qml/ExecutablesDialog.qml:146
+#: src/atmora/qml/IniEditorDialog.qml:28
+#, kde-format
+msgctxt "@action:button"
+msgid "Save"
+msgstr ""
+
+#: src/atmora/qml/ExecutablesDialog.qml:146
+#, kde-format
+msgctxt "@action:button"
+msgid "Add"
+msgstr ""
+
+#: src/atmora/qml/FilesDialog.qml:18
+#, fuzzy, kde-format
+msgctxt "@title:window %1 is a mod name"
+msgid "Files of %1"
+msgstr "プロファイル: %1"
+
+#: src/atmora/qml/FilesDialog.qml:19
+#, kde-format
+msgctxt "@title:window %1 is an archive file name"
+msgid "Contents of %1"
+msgstr ""
+
+#: src/atmora/qml/FilesDialog.qml:34
+#, kde-format
+msgid "Where the mod's files appear when it is mounted, relative to the game folder. When several enabled mods have the same file, the one with the highest priority wins. Files in the mod's archives (.bsa) are listed too: archives override each other in plugin load order, and loose files override every archive."
+msgstr ""
+
+#: src/atmora/qml/FilesDialog.qml:35
+#, fuzzy, kde-format
+msgid "The files in the archive, before installing."
+msgstr "Mod をダウンロードする前にインスタンスを作成してください。"
+
+#: src/atmora/qml/FilesDialog.qml:41
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Filter files…"
+msgstr ""
+
+#: src/atmora/qml/FilesDialog.qml:71
+#, kde-format
+msgid "No matching files"
+msgstr ""
+
+#: src/atmora/qml/FilesDialog.qml:71
+#, fuzzy, kde-format
+msgid "No files"
+msgstr "プロファイル:"
+
+#: src/atmora/qml/FilesDialog.qml:112
+#, fuzzy, kde-format
+msgid "%2 of %1 file"
+msgid_plural "%2 of %1 files"
+msgstr[0] "Mod %1、ファイル %2"
+
+#: src/atmora/qml/FilesDialog.qml:113
+#, fuzzy, kde-format
+msgid "%1 file"
+msgid_plural "%1 files"
+msgstr[0] "Mod %1、ファイル %2"
+
+#: src/atmora/qml/IniEditorDialog.qml:20
+#, kde-format
+msgctxt "@title:window"
+msgid "Edit INI Files"
+msgstr ""
+
+#: src/atmora/qml/IniEditorDialog.qml:34
+#, kde-format
+msgid "Saved %1. The previous version is kept as %1.atmora-backup."
+msgstr ""
+
+#: src/atmora/qml/IniEditorDialog.qml:39
+#, kde-format
+msgctxt "@action:button"
+msgid "Revert"
+msgstr ""
+
+#: src/atmora/qml/IniEditorDialog.qml:45 src/atmora/qml/Onboarding.qml:288
+#, kde-format
+msgctxt "@action:button"
+msgid "Close"
+msgstr "閉じる"
+
+#: src/atmora/qml/IniEditorDialog.qml:56
+#, fuzzy, kde-format
+msgctxt "@label:listbox"
+msgid "File:"
+msgstr "プロファイル:"
+
+#: src/atmora/qml/IniEditorDialog.qml:69
+#, kde-format
+msgid "Save or revert to switch files."
+msgstr ""
+
+#: src/atmora/qml/IniEditorDialog.qml:90
+#, kde-format
+msgid "This file does not exist yet; saving creates it."
+msgstr ""
+
+#: src/atmora/qml/InstallDialog.qml:24
+#, kde-format
+msgctxt "@title:window %1 is an archive file name"
+msgid "Install %1"
+msgstr ""
+
+#: src/atmora/qml/InstallDialog.qml:40 src/atmora/qml/Onboarding.qml:256
+#, kde-format
+msgctxt "@action:button"
+msgid "Back"
+msgstr "戻る"
+
+#: src/atmora/qml/InstallDialog.qml:47 src/atmora/qml/Onboarding.qml:264
+#, kde-format
+msgctxt "@action:button"
+msgid "Next"
+msgstr "次へ"
+
+#: src/atmora/qml/InstallDialog.qml:54 src/atmora/qml/Main.qml:794
+#, kde-format
+msgctxt "@action:button"
+msgid "Install"
+msgstr ""
+
+#: src/atmora/qml/InstallDialog.qml:55 src/atmora/qml/InstallDialog.qml:126
+#, kde-format
+msgctxt "@action:button"
+msgid "Merge"
+msgstr ""
+
+#: src/atmora/qml/InstallDialog.qml:55 src/atmora/qml/InstallDialog.qml:120
+#, kde-format
+msgctxt "@action:button"
+msgid "Replace"
+msgstr ""
+
+#: src/atmora/qml/InstallDialog.qml:62 src/atmora/qml/Main.qml:221
+#: src/atmora/qml/Main.qml:259 src/atmora/qml/Main.qml:286
+#: src/atmora/qml/Main.qml:314 src/atmora/qml/Onboarding.qml:273
+#, kde-format
+msgctxt "@action:button"
+msgid "Cancel"
+msgstr "キャンセル"
+
+#: src/atmora/qml/InstallDialog.qml:82
+#, kde-format
+msgid "Extracting %1…"
+msgstr ""
+
+#: src/atmora/qml/InstallDialog.qml:82
+#, kde-format
+msgid "Installing %1…"
+msgstr ""
+
+#: src/atmora/qml/InstallDialog.qml:91
+#, fuzzy, kde-format
+msgctxt "@label:textbox"
+msgid "Mod name:"
+msgstr "Mod 名"
+
+#: src/atmora/qml/InstallDialog.qml:109
+#, kde-format
+msgid "A mod with this name is installed. Merging adds the archive's files to it, replacing files of the same name and keeping the others."
+msgstr ""
+
+#: src/atmora/qml/InstallDialog.qml:111
+#, kde-format
+msgid "Upgrades the installed %1 from version %2 to %3. Its old files are removed; its priority and whether it is enabled stay."
+msgstr ""
+
+#: src/atmora/qml/InstallDialog.qml:112
+#, kde-format
+msgid "Replaces the installed %1, a version of the same Nexus Mods file. Its old files are removed; its priority and whether it is enabled stay."
+msgstr ""
+
+#: src/atmora/qml/InstallDialog.qml:113
+#, kde-format
+msgid "A mod with this name is installed. Replacing removes its old files."
+msgstr ""
+
+#: src/atmora/qml/InstallDialog.qml:132
+#, kde-format
+msgctxt "@action:button"
+msgid "Rename"
+msgstr ""
+
+#: src/atmora/qml/InstallDialog.qml:144
+#, kde-format
+msgid "Installs the files in the archive's folder %1."
+msgstr ""
+
+#: src/atmora/qml/InstallDialog.qml:145
+#, kde-format
+msgid "Installs the files at the top of the archive."
+msgstr ""
+
+#: src/atmora/qml/InstallDialog.qml:159
+#, kde-format
+msgid "Atmora cannot tell which files of this archive to install. Select the folder that holds the mod's files, such as its meshes and textures folders or its plugins."
+msgstr ""
+
+#: src/atmora/qml/InstallDialog.qml:173
+#, kde-format
+msgctxt "@item:inlistbox the top level of an archive"
+msgid "(Archive root)"
+msgstr ""
+
+#: src/atmora/qml/InstallDialog.qml:193
+#, kde-format
+msgctxt "@title %1 is the mod, %2 the installer step"
+msgid "%1: %2"
+msgstr ""
+
+#: src/atmora/qml/InstallDialog.qml:235
+#, fuzzy, kde-format
+msgid "Select at least one."
+msgstr "管理するゲームを選択してください。"
+
+#: src/atmora/qml/InstallDialog.qml:236
+#, fuzzy, kde-format
+msgid "Select one or none."
+msgstr "Mod フォルダーを選択"
+
+#: src/atmora/qml/InstallDialog.qml:315
+#, kde-format
+msgid "Point at an option to see its description."
+msgstr ""
+
+#: src/atmora/qml/Main.qml:13
+#, kde-format
+msgctxt "@title:window %1 is the instance name"
+msgid "Atmora – %1"
+msgstr "Atmora – %1"
+
+#: src/atmora/qml/Main.qml:13 src/atmora/main.py:152
+#, kde-format
+msgctxt "@title:window"
+msgid "Atmora"
+msgstr "Atmora"
+
+#: src/atmora/qml/Main.qml:47
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Executables…"
+msgstr ""
+
+#: src/atmora/qml/Main.qml:52
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Edit INI Files…"
+msgstr ""
+
+#: src/atmora/qml/Main.qml:57
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Backups…"
+msgstr ""
+
+#: src/atmora/qml/Main.qml:62
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Nexus Mods Account…"
+msgstr "Nexus Mods アカウント…"
+
+#: src/atmora/qml/Main.qml:67
+#, kde-format
+msgid "About Atmora"
+msgstr "Atmora について"
+
+#: src/atmora/qml/Main.qml:72
+#, kde-format
+msgid "Quit"
+msgstr "終了"
+
+#: src/atmora/qml/Main.qml:138
+#, kde-format
+msgid "Restored the mod list and load order."
+msgstr ""
+
+#: src/atmora/qml/Main.qml:178
+#, kde-format
+msgid "Drop archives to install them"
+msgstr ""
+
+#: src/atmora/qml/Main.qml:203
+#, kde-format
+msgctxt "@title:window"
+msgid "Create Mod from Loose Files"
+msgstr ""
+
+#: src/atmora/qml/Main.qml:209
+#, fuzzy, kde-format
+msgctxt "@action:button"
+msgid "Create Mod"
+msgstr "プレフィックスを作成"
+
+#: src/atmora/qml/Main.qml:215
+#, kde-format
+msgid "Created the mod %1 from the loose files."
+msgstr ""
+
+#: src/atmora/qml/Main.qml:231
+#, kde-format
+msgid "The loose files move into a new mod with the highest priority, for example \"FNIS Output\"."
+msgstr ""
+
+#: src/atmora/qml/Main.qml:236
+#, fuzzy, kde-format
+msgctxt "@info:placeholder"
+msgid "Mod name"
+msgstr "Mod 名"
+
+#: src/atmora/qml/Main.qml:244
+#, kde-format
+msgctxt "@title:window"
+msgid "Clear Loose Files"
+msgstr ""
+
+#: src/atmora/qml/Main.qml:245
+#, kde-format
+msgid "Move all loose files in the overwrite folder to the trash? Programs such as FNIS create them again when run."
+msgstr ""
+
+#: src/atmora/qml/Main.qml:249 src/atmora/qml/Main.qml:277
+#, kde-format
+msgctxt "@action:button"
+msgid "Move to Trash"
+msgstr ""
+
+#: src/atmora/qml/Main.qml:272
+#, fuzzy, kde-format
+msgctxt "@title:window"
+msgid "Delete Archive"
+msgstr "SKSE のアーカイブを選択"
+
+#: src/atmora/qml/Main.qml:273
+#, kde-format
+msgid "Move %1 to the trash? Mods installed from it stay installed."
+msgstr ""
+
+#: src/atmora/qml/Main.qml:299
+#, fuzzy, kde-format
+msgctxt "@title:window"
+msgid "Uninstall Mod"
+msgid_plural "Uninstall Mods"
+msgstr[0] "Mod はインストールされていません"
+
+#: src/atmora/qml/Main.qml:300
+#, kde-format
+msgid "Uninstall %2? Its folder is deleted, including any changes made to its files. Its archive stays in Downloads, so it can be installed again."
+msgid_plural "Uninstall these %1 mods? Their folders are deleted, including any changes made to their files. Their archives stay in Downloads, so they can be installed again.<br>%2"
+msgstr[0] ""
+
+#: src/atmora/qml/Main.qml:306
+#, fuzzy, kde-format
+msgctxt "@action:button"
+msgid "Uninstall"
+msgstr "Mod はインストールされていません"
+
+#: src/atmora/qml/Main.qml:325
+#, kde-format
+msgid "LOOT sorted the load order."
+msgstr ""
+
+#: src/atmora/qml/Main.qml:343
+#, fuzzy, kde-format
+msgid "Installed %1."
+msgstr "インスタンス名: %1"
+
+#: src/atmora/qml/Main.qml:349
+#, fuzzy, kde-format
+msgid "Uninstalled %1."
+msgstr "インスタンス名: %1"
+
+#: src/atmora/qml/Main.qml:362
+#, kde-format
+msgctxt "@title:window"
+msgid "Locked"
+msgstr "ロック中"
+
+#: src/atmora/qml/Main.qml:362
+#, kde-format
+msgctxt "@title:window"
+msgid "Starting"
+msgstr "起動中"
+
+#: src/atmora/qml/Main.qml:371
+#, kde-format
+msgctxt "@action:button"
+msgid "Unlock"
+msgstr "ロック解除"
+
+#: src/atmora/qml/Main.qml:386
+#, kde-format
+msgid "%1 is running. Atmora is locked until it exits."
+msgstr "%1 を実行中です。終了するまで Atmora はロックされます。"
+
+#
+#: src/atmora/qml/Main.qml:387
+#, fuzzy, kde-format
+msgid "Mounting the mods in the game folder…"
+msgstr "SKSE をゲームフォルダーにコピーできませんでした: %1"
+
+#: src/atmora/qml/Main.qml:388
+#, kde-format
+msgid "Starting %1 through Steam…"
+msgstr "Steam 経由で %1 を起動しています…"
+
+#: src/atmora/qml/Main.qml:397
+#, kde-format
+msgctxt "@title:window"
+msgid "Nexus Mods Account"
+msgstr "Nexus Mods アカウント"
+
+#: src/atmora/qml/Main.qml:414
+#, kde-format
+msgctxt "@title"
+msgid "Mods"
+msgstr "Mod"
+
+#: src/atmora/qml/Main.qml:471
+#, kde-format
+msgctxt "@action:button"
+msgid "Executables…"
+msgstr ""
+
+#: src/atmora/qml/Main.qml:473
+#, kde-format
+msgid "Add programs to run with the mods mounted, such as xEdit, Nemesis or Synthesis"
+msgstr ""
+
+#: src/atmora/qml/Main.qml:478
+#, kde-format
+msgctxt "@action:button"
+msgid "Run"
+msgstr "実行"
+
+#: src/atmora/qml/Main.qml:510
+#, kde-format
+msgctxt "@title:tab"
+msgid "Plugins"
+msgstr "プラグイン"
+
+#: src/atmora/qml/Main.qml:515
+#, kde-format
+msgctxt "@title:tab"
+msgid "Downloads"
+msgstr "ダウンロード"
+
+#: src/atmora/qml/Main.qml:518
+#, kde-format
+msgctxt "@title:tab"
+msgid "Saves"
+msgstr ""
+
+#: src/atmora/qml/Main.qml:573
+#, kde-format
+msgctxt "@action:button"
+msgid "Add Archives…"
+msgstr ""
+
+#: src/atmora/qml/Main.qml:584
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Search by name…"
+msgstr ""
+
+#: src/atmora/qml/Main.qml:595
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Show:"
+msgstr ""
+
+#: src/atmora/qml/Main.qml:603
+#, kde-format
+msgctxt "@item:inlistbox download status"
+msgid "All"
+msgstr ""
+
+#: src/atmora/qml/Main.qml:604
+#, fuzzy, kde-format
+msgctxt "@item:inlistbox download status: never installed"
+msgid "Downloaded"
+msgstr "ダウンロード"
+
+#: src/atmora/qml/Main.qml:605
+#, fuzzy, kde-format
+msgctxt "@item:inlistbox download status"
+msgid "Installed"
+msgstr "Mod はインストールされていません"
+
+#: src/atmora/qml/Main.qml:606
+#, fuzzy, kde-format
+msgctxt "@item:inlistbox download status: installed before, not anymore"
+msgid "Uninstalled"
+msgstr "Mod はインストールされていません"
+
+#: src/atmora/qml/Main.qml:607
+#, fuzzy, kde-format
+msgctxt "@item:inlistbox download status"
+msgid "Downloading"
+msgstr "ダウンロード中"
+
+#: src/atmora/qml/Main.qml:608
+#, fuzzy, kde-format
+msgctxt "@item:inlistbox download status"
+msgid "Failed"
+msgstr "失敗"
+
+#: src/atmora/qml/Main.qml:609
+#, kde-format
+msgctxt "@item:inlistbox download status"
+msgid "Hidden"
+msgstr ""
+
+#: src/atmora/qml/Main.qml:613
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Sort:"
+msgstr ""
+
+#: src/atmora/qml/Main.qml:621
+#, kde-format
+msgctxt "@item:inlistbox sort order"
+msgid "Newest first"
+msgstr ""
+
+#: src/atmora/qml/Main.qml:622
+#, kde-format
+msgctxt "@item:inlistbox sort order"
+msgid "Oldest first"
+msgstr ""
+
+#: src/atmora/qml/Main.qml:623
+#, kde-format
+msgctxt "@item:inlistbox sort order"
+msgid "Name (A–Z)"
+msgstr ""
+
+#: src/atmora/qml/Main.qml:624
+#, kde-format
+msgctxt "@item:inlistbox sort order"
+msgid "Name (Z–A)"
+msgstr ""
+
+#: src/atmora/qml/Main.qml:643
+#, kde-format
+msgid "No downloads yet"
+msgstr "ダウンロードはまだありません"
+
+#: src/atmora/qml/Main.qml:644
+#, fuzzy, kde-format
+msgid "Click \"Mod Manager Download\" on a mod's Files tab on Nexus Mods to download it here, or add archives you downloaded yourself."
+msgstr "Nexus Mods の Mod の「Files」タブで「Mod Manager Download」をクリックすると、ここにダウンロードされます。"
+
+#: src/atmora/qml/Main.qml:646
+#, kde-format
+msgctxt "@action:button"
+msgid "Nexus Mods Account…"
+msgstr "Nexus Mods アカウント…"
+
+#: src/atmora/qml/Main.qml:657
+#, fuzzy, kde-format
+msgid "No matching downloads"
+msgstr "ダウンロードはまだありません"
+
+#: src/atmora/qml/Main.qml:693
+#, kde-format
+msgctxt "@info:status"
+msgid "Waiting for Nexus Mods…"
+msgstr "Nexus Mods の応答を待っています…"
+
+#: src/atmora/qml/Main.qml:694
+#, kde-format
+msgctxt "@info:status"
+msgid "Downloading"
+msgstr "ダウンロード中"
+
+#: src/atmora/qml/Main.qml:695
+#, kde-format
+msgctxt "@info:status"
+msgid "Copying"
+msgstr ""
+
+#: src/atmora/qml/Main.qml:696
+#, kde-format
+msgctxt "@info:status"
+msgid "Paused"
+msgstr ""
+
+#: src/atmora/qml/Main.qml:697
+#, kde-format
+msgctxt "@info:status"
+msgid "Failed"
+msgstr "失敗"
+
+#: src/atmora/qml/Main.qml:698
+#, fuzzy, kde-format
+msgctxt "@info:status"
+msgid "Installed"
+msgstr "Mod はインストールされていません"
+
+#: src/atmora/qml/Main.qml:699
+#, fuzzy, kde-format
+msgctxt "@info:status installed before, not anymore"
+msgid "Uninstalled"
+msgstr "Mod はインストールされていません"
+
+#: src/atmora/qml/Main.qml:700
+#, fuzzy, kde-format
+msgctxt "@info:status never installed"
+msgid "Downloaded"
+msgstr "ダウンロード"
+
+#: src/atmora/qml/Main.qml:707
+#, kde-format
+msgctxt "@action:button"
+msgid "Pause"
+msgstr ""
+
+#: src/atmora/qml/Main.qml:716
+#, kde-format
+msgctxt "@action:button"
+msgid "Resume"
+msgstr ""
+
+#: src/atmora/qml/Main.qml:725
+#, kde-format
+msgctxt "@action:button"
+msgid "Retry"
+msgstr ""
+
+#: src/atmora/qml/Main.qml:734
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove from List"
+msgstr ""
+
+#: src/atmora/qml/Main.qml:735
+#, kde-format
+msgid "Removes this entry and its partly downloaded file"
+msgstr ""
+
+#: src/atmora/qml/Main.qml:743
+#, kde-format
+msgctxt "@action:button"
+msgid "Show in List"
+msgstr ""
+
+#: src/atmora/qml/Main.qml:743
+#, kde-format
+msgctxt "@action:button"
+msgid "Hide from List"
+msgstr ""
+
+#: src/atmora/qml/Main.qml:744
+#, kde-format
+msgid "Hides this archive from the list without deleting it; Show: Hidden lists it again"
+msgstr ""
+
+#: src/atmora/qml/Main.qml:758
+#, kde-format
+msgctxt "@action:button"
+msgid "Show Contents"
+msgstr ""
+
+#: src/atmora/qml/Main.qml:770
+#, fuzzy, kde-format
+msgctxt "@action:button"
+msgid "Look Up on Nexus Mods"
+msgstr "Nexus Mods を開く"
+
+#: src/atmora/qml/Main.qml:781
+#, fuzzy, kde-format
+msgctxt "@action:button"
+msgid "Delete Archive"
+msgstr "SKSE のアーカイブを選択"
+
+#: src/atmora/qml/Main.qml:794
+#, kde-format
+msgctxt "@action:button"
+msgid "Reinstall"
+msgstr ""
+
+#: src/atmora/qml/Main.qml:808
+#, fuzzy, kde-format
+msgid "Not found on Nexus Mods"
+msgstr "Nexus Mods を開く"
+
+#: src/atmora/qml/Main.qml:811
+#, fuzzy, kde-format
+msgctxt "@info %1 is a mod name, %2 its version"
+msgid "%1 %2"
+msgstr "%1 %2"
+
+#: src/atmora/qml/Main.qml:832
+#, fuzzy, kde-format
+msgctxt "@info %1 is a size, %2 a date"
+msgid "%1, added %2"
+msgstr "%1、%2/s"
+
+#: src/atmora/qml/ModListPane.qml:112
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Profile:"
+msgstr "プロファイル:"
+
+#: src/atmora/qml/ModListPane.qml:123
+#, kde-format
+msgctxt "@action:button"
+msgid "Manage Profiles…"
+msgstr ""
+
+#: src/atmora/qml/ModListPane.qml:135
+#, kde-format
+msgctxt "@action:button"
+msgid "Check for Updates"
+msgstr ""
+
+#: src/atmora/qml/ModListPane.qml:138
+#, kde-format
+msgid "Asks Nexus Mods whether the installed mods have newer files. Only mods downloaded from Nexus Mods or whose archive was found there can be checked."
+msgstr ""
+
+#: src/atmora/qml/ModListPane.qml:156
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Search mods…"
+msgstr ""
+
+#: src/atmora/qml/ModListPane.qml:163
+#, kde-format
+msgctxt "@item:inlistbox mod filter"
+msgid "All mods"
+msgstr ""
+
+#: src/atmora/qml/ModListPane.qml:164
+#, kde-format
+msgctxt "@item:inlistbox mod filter"
+msgid "Enabled"
+msgstr ""
+
+#: src/atmora/qml/ModListPane.qml:165
+#, kde-format
+msgctxt "@item:inlistbox mod filter"
+msgid "Disabled"
+msgstr ""
+
+#: src/atmora/qml/ModListPane.qml:166
+#, kde-format
+msgctxt "@item:inlistbox mod filter"
+msgid "With conflicts"
+msgstr ""
+
+#: src/atmora/qml/ModListPane.qml:167
+#, fuzzy, kde-format
+msgctxt "@item:inlistbox mod filter"
+msgid "Overridden"
+msgstr "Overwrite: %1"
+
+#: src/atmora/qml/ModListPane.qml:168
+#, kde-format
+msgctxt "@item:inlistbox mod filter"
+msgid "Update available"
+msgstr ""
+
+#: src/atmora/qml/ModListPane.qml:173
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "All categories"
+msgstr ""
+
+#: src/atmora/qml/ModListPane.qml:173
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "No category"
+msgstr ""
+
+#: src/atmora/qml/ModListPane.qml:190
+#, kde-format
+msgctxt "@title:column"
+msgid "Mod Name"
+msgstr "Mod 名"
+
+#: src/atmora/qml/ModListPane.qml:198
+#, kde-format
+msgctxt "@title:column"
+msgid "Category"
+msgstr ""
+
+#: src/atmora/qml/ModListPane.qml:203
+#, kde-format
+msgctxt "@title:column"
+msgid "Version"
+msgstr "バージョン"
+
+#: src/atmora/qml/ModListPane.qml:208
+#, kde-format
+msgctxt "@title:column"
+msgid "Priority"
+msgstr "優先度"
+
+#: src/atmora/qml/ModListPane.qml:234
+#, fuzzy, kde-format
+msgid "No matching mods"
+msgstr "ダウンロードはまだありません"
+
+#: src/atmora/qml/ModListPane.qml:234
+#, kde-format
+msgid "No mods installed"
+msgstr "Mod はインストールされていません"
+
+#: src/atmora/qml/ModListPane.qml:235
+#, kde-format
+msgid "Mods in this instance's mods folder are listed here."
+msgstr "このインスタンスの mods フォルダーにある Mod がここに表示されます。"
+
+#: src/atmora/qml/ModListPane.qml:246
+#, kde-format
+msgid "Loose files that programs created while the mods were mounted. They are mounted above every mod."
+msgstr ""
+
+#: src/atmora/qml/ModListPane.qml:262
+#, fuzzy, kde-format
+msgid "Overwrite (%1 loose file)"
+msgid_plural "Overwrite (%1 loose files)"
+msgstr[0] "Overwrite: %1"
+
+#: src/atmora/qml/ModListPane.qml:268 src/atmora/qml/ModListPane.qml:405
+#, kde-format
+msgctxt "@info number of files this mod overrides"
+msgid "+%1"
+msgstr ""
+
+#: src/atmora/qml/ModListPane.qml:270 src/atmora/qml/ModListPane.qml:407
+#, fuzzy, kde-format
+msgid "Overrides %1 file of %2"
+msgid_plural "Overrides %1 files of %2"
+msgstr[0] "Mod %1、ファイル %2"
+
+#: src/atmora/qml/ModListPane.qml:279
+#, kde-format
+msgctxt "@action:button"
+msgid "Create Mod from Loose Files"
+msgstr ""
+
+#: src/atmora/qml/ModListPane.qml:288
+#, kde-format
+msgctxt "@action:button"
+msgid "Clear Loose Files"
+msgstr ""
+
+#: src/atmora/qml/ModListPane.qml:395
+#, kde-format
+msgctxt "@action:button %1 is a version"
+msgid "Update %1"
+msgstr ""
+
+#: src/atmora/qml/ModListPane.qml:396
+#, kde-format
+msgid "Version %1 is on Nexus Mods. Open the mod's files page to download it."
+msgstr ""
+
+#: src/atmora/qml/ModListPane.qml:416
+#, kde-format
+msgctxt "@info number of files of this mod that others override"
+msgid "−%1"
+msgstr ""
+
+#: src/atmora/qml/ModListPane.qml:418
+#, kde-format
+msgid "%1 file overridden by %2"
+msgid_plural "%1 files overridden by %2"
+msgstr[0] ""
+
+#: src/atmora/qml/ModListPane.qml:457
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Enable"
+msgstr ""
+
+#: src/atmora/qml/ModListPane.qml:463
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Disable"
+msgstr ""
+
+#: src/atmora/qml/ModListPane.qml:470
+#, fuzzy, kde-format
+msgctxt "@action:inmenu"
+msgid "Show Files"
+msgstr "プロファイル:"
+
+#: src/atmora/qml/ModListPane.qml:476
+#, fuzzy, kde-format
+msgctxt "@action:inmenu"
+msgid "Open on Nexus Mods"
+msgstr "Nexus Mods を開く"
+
+#: src/atmora/qml/ModListPane.qml:482
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Rename…"
+msgstr ""
+
+#: src/atmora/qml/ModListPane.qml:492
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Set Category…"
+msgstr ""
+
+#: src/atmora/qml/ModListPane.qml:502
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Add Separator Above…"
+msgstr ""
+
+#: src/atmora/qml/ModListPane.qml:512
+#, fuzzy, kde-format
+msgctxt "@action:inmenu"
+msgid "Uninstall Selected…"
+msgstr "Mod はインストールされていません"
+
+#: src/atmora/qml/ModListPane.qml:512
+#, fuzzy, kde-format
+msgctxt "@action:inmenu"
+msgid "Uninstall…"
+msgstr "Mod はインストールされていません"
+
+#: src/atmora/qml/ModListPane.qml:525
+#, kde-format
+msgctxt "@title:window"
+msgid "Set Category"
+msgstr ""
+
+#: src/atmora/qml/ModListPane.qml:535
+#, kde-format
+msgid "Category for %1 mod; leave empty for none:"
+msgid_plural "Category for %1 mods; leave empty for none:"
+msgstr[0] ""
+
+#: src/atmora/qml/ModListPane.qml:549
+#, kde-format
+msgctxt "@title:window"
+msgid "Add Separator"
+msgstr ""
+
+#: src/atmora/qml/ModListPane.qml:562
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Separator name, e.g. Graphics"
+msgstr ""
+
+#: src/atmora/qml/ModListPane.qml:571
+#, fuzzy, kde-format
+msgctxt "@title:window"
+msgid "Rename Mod"
+msgstr "プレフィックスを作成"
+
+#: src/atmora/qml/NexusAccount.qml:46
+#, kde-format
+msgid "Linking with Nexus Mods lets the \"Mod Manager Download\" buttons on the Nexus Mods website send downloads straight to Atmora. This is optional."
+msgstr "Nexus Mods と連携すると、Nexus Mods ウェブサイトの「Mod Manager Download」ボタンから Atmora に直接ダウンロードできます。この設定は省略できます。"
+
+#: src/atmora/qml/NexusAccount.qml:53
+#, kde-format
+msgid "Connected as %1."
+msgstr "%1 として接続しています。"
+
+#: src/atmora/qml/NexusAccount.qml:53
+#, kde-format
+msgid "A Nexus Mods API key is saved."
+msgstr "Nexus Mods の API キーは保存済みです。"
+
+#: src/atmora/qml/NexusAccount.qml:56
+#, kde-format
+msgctxt "@action:button"
+msgid "Disconnect"
+msgstr "切断"
+
+#: src/atmora/qml/NexusAccount.qml:70
+#, kde-format
+msgid "Copy your personal API key from the Nexus Mods website and paste it here:"
+msgstr "Nexus Mods ウェブサイトで個人用 API キーをコピーし、ここに貼り付けてください:"
+
+#: src/atmora/qml/NexusAccount.qml:81
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "API key"
+msgstr "API キー"
+
+#: src/atmora/qml/NexusAccount.qml:86
+#, kde-format
+msgctxt "@action:button"
+msgid "Connect"
+msgstr "接続"
+
+#: src/atmora/qml/NexusAccount.qml:98
+#, kde-format
+msgctxt "@action:button"
+msgid "Get Your API Key"
+msgstr "API キーを取得"
+
+#: src/atmora/qml/Onboarding.qml:150
+#, kde-format
+msgid "Steam is not running. Start Steam, then press Play for Skyrim."
+msgstr "Steam が起動していません。Steam を起動してから、Skyrim の「プレイ」を押してください。"
+
+#: src/atmora/qml/Onboarding.qml:165
+#, kde-format
+msgctxt "@info setting is on"
+msgid "Yes"
+msgstr "はい"
+
+#: src/atmora/qml/Onboarding.qml:165
+#, kde-format
+msgctxt "@info setting is off"
+msgid "No"
+msgstr "いいえ"
+
+#: src/atmora/qml/Onboarding.qml:171
+#, kde-format
+msgctxt "@title:window"
+msgid "Creating a new instance"
+msgstr "新しいインスタンスの作成"
+
+#: src/atmora/qml/Onboarding.qml:264
+#, kde-format
+msgctxt "@action:button"
+msgid "Finish"
+msgstr "完了"
+
+#: src/atmora/qml/Onboarding.qml:280
+#, kde-format
+msgctxt "@action:button"
+msgid "Play in Steam"
+msgstr "Steam でプレイ"
+
+#: src/atmora/qml/Onboarding.qml:299
+#, kde-format
+msgid "Atmora is set up."
+msgstr "Atmora のセットアップが完了しました。"
+
+#: src/atmora/qml/Onboarding.qml:304
+#, kde-format
+msgid "From now on, open Atmora by pressing Play for Skyrim in Steam. Opening Atmora any other way, such as from the application menu, starts it through Steam as well."
+msgstr "今後は、Steam で Skyrim の「プレイ」を押して Atmora を開いてください。アプリケーションメニューなど他の方法で Atmora を開いた場合も、Steam 経由で起動します。"
+
+#: src/atmora/qml/Onboarding.qml:324
+#, kde-format
+msgid "Choose the language Atmora should use:"
+msgstr "Atmora で使用する言語を選択してください:"
+
+#: src/atmora/qml/Onboarding.qml:348
+#, kde-format
+msgid "What is an instance?"
+msgstr "インスタンスとは？"
+
+#: src/atmora/qml/Onboarding.qml:353
+#, kde-format
+msgid "An instance is a full set of mods, downloads, profiles and configuration for one Skyrim installation. Atmora can manage several instances and switch between them freely."
+msgstr "インスタンスとは、1 つの Skyrim インストールに対する Mod、ダウンロード、プロファイル、設定の一式です。Atmora は複数のインスタンスを管理し、自由に切り替えることができます。"
+
+#: src/atmora/qml/Onboarding.qml:358
+#, kde-format
+msgid "This wizard will guide you through creating your first instance."
+msgstr "このウィザードで最初のインスタンスを作成します。"
+
+#: src/atmora/qml/Onboarding.qml:371
+#, kde-format
+msgid "Select the game to manage."
+msgstr "管理するゲームを選択してください。"
+
+#: src/atmora/qml/Onboarding.qml:378
+#, kde-format
+msgid "No Skyrim installation was found in your Steam libraries. Use Browse to select the game folder."
+msgstr "Steam ライブラリに Skyrim のインストールが見つかりませんでした。「参照…」でゲームフォルダーを選択してください。"
+
+#: src/atmora/qml/Onboarding.qml:423
+#, kde-format
+msgid "This Steam library cannot be read, so games in it are not listed:<br>%2"
+msgid_plural "These Steam libraries cannot be read, so games in them are not listed:<br>%2"
+msgstr[0] "次の Steam ライブラリを読み取れないため、そのゲームは表示されません:<br>%2"
+
+#: src/atmora/qml/Onboarding.qml:433
+#, kde-format
+msgid "%1 in %2"
+msgstr "%2 の %1"
+
+#: src/atmora/qml/Onboarding.qml:440
+#, kde-format
+msgid "No Skyrim executable was found in this folder."
+msgstr "このフォルダーに Skyrim の実行ファイルが見つかりませんでした。"
+
+#: src/atmora/qml/Onboarding.qml:451
+#, kde-format
+msgctxt "@title:window"
+msgid "Select the Skyrim game folder"
+msgstr "Skyrim のゲームフォルダーを選択"
+
+#: src/atmora/qml/Onboarding.qml:471
+#, kde-format
+msgid "Install the Skyrim Script Extender (SKSE)."
+msgstr "Skyrim Script Extender (SKSE) をインストールします。"
+
+#: src/atmora/qml/Onboarding.qml:484
+#, kde-format
+msgid "Many mods require SKSE. It is installed directly into the game folder:<br><b>%1</b>"
+msgstr "多くの Mod には SKSE が必要です。SKSE はゲームフォルダーに直接インストールされます:<br><b>%1</b>"
+
+#: src/atmora/qml/Onboarding.qml:493
+#, kde-format
+msgid "SKSE was installed."
+msgstr "SKSE をインストールしました。"
+
+#: src/atmora/qml/Onboarding.qml:494
+#, kde-format
+msgid "SKSE for game version %1 is already installed."
+msgstr "ゲームバージョン %1 用の SKSE は既にインストールされています。"
+
+#: src/atmora/qml/Onboarding.qml:495
+#, kde-format
+msgid "The installed SKSE does not support game version %1. Install the matching version."
+msgstr "インストール済みの SKSE はゲームバージョン %1 に対応していません。対応するバージョンをインストールしてください。"
+
+#: src/atmora/qml/Onboarding.qml:496
+#, kde-format
+msgid "SKSE is not installed. You can also skip this and install it later."
+msgstr "SKSE はインストールされていません。この手順を省略して後でインストールすることもできます。"
+
+#: src/atmora/qml/Onboarding.qml:504
+#, kde-format
+msgid "SKSE %1 for game version %2 is only available on Nexus Mods. Download it there, then install it from the archive."
+msgstr "ゲームバージョン %2 用の SKSE %1 は Nexus Mods でのみ配布されています。そこでダウンロードしてから、アーカイブからインストールしてください。"
+
+#: src/atmora/qml/Onboarding.qml:505
+#, kde-format
+msgid "No known SKSE build matches game version %1. Download it from the SKSE website, then install it from the archive."
+msgstr "ゲームバージョン %1 に対応する既知の SKSE ビルドがありません。SKSE のウェブサイトからダウンロードしてから、アーカイブからインストールしてください。"
+
+#: src/atmora/qml/Onboarding.qml:514
+#, kde-format
+msgctxt "@action:button"
+msgid "Download and Install SKSE %1"
+msgstr "SKSE %1 をダウンロードしてインストール"
+
+#: src/atmora/qml/Onboarding.qml:524
+#, kde-format
+msgctxt "@action:button"
+msgid "Open Nexus Mods"
+msgstr "Nexus Mods を開く"
+
+#: src/atmora/qml/Onboarding.qml:524
+#, kde-format
+msgctxt "@action:button"
+msgid "Open SKSE Website"
+msgstr "SKSE のウェブサイトを開く"
+
+#: src/atmora/qml/Onboarding.qml:530
+#, kde-format
+msgctxt "@action:button"
+msgid "Install from Archive…"
+msgstr "アーカイブからインストール…"
+
+#: src/atmora/qml/Onboarding.qml:552
+#, kde-format
+msgctxt "@title:window"
+msgid "Select the SKSE archive"
+msgstr "SKSE のアーカイブを選択"
+
+#: src/atmora/qml/Onboarding.qml:553
+#, kde-format
+msgid "Archives (*.7z *.zip)"
+msgstr "アーカイブ (*.7z *.zip)"
+
+#: src/atmora/qml/Onboarding.qml:588
+#, kde-format
+msgid "Select the Proton version to run Skyrim with."
+msgstr "Skyrim の実行に使用する Proton のバージョンを選択してください。"
+
+#: src/atmora/qml/Onboarding.qml:610
+#, kde-format
+msgid "Atmora adds a compatibility tool to Steam and sets Skyrim to use it. Pressing Play for Skyrim in Steam then opens Atmora, and Atmora's Run button starts SKSE, the launcher or the game with this Proton version, inside Skyrim's usual Proton prefix."
+msgstr "Atmora は Steam に互換性ツールを追加し、Skyrim がそれを使用するよう設定します。その後、Steam で Skyrim の「プレイ」を押すと Atmora が開き、Atmora の「実行」ボタンで、SKSE、ランチャー、またはゲームを、この Proton バージョンで Skyrim の通常の Proton プレフィックス内で起動します。"
+
+#: src/atmora/qml/Onboarding.qml:616
+#, kde-format
+msgctxt "@item:inlistbox %1 is a Proton version"
+msgid "%1 (recommended)"
+msgstr "%1 (推奨)"
+
+#: src/atmora/qml/Onboarding.qml:625
+#, kde-format
+msgid "No Proton version is installed. Install Proton 10.0 in Steam (it is listed in the Library under Tools), then come back to this page."
+msgstr "Proton がインストールされていません。Steam で Proton 10.0 をインストールしてから (ライブラリの「ツール」にあります)、このページに戻ってください。"
+
+#: src/atmora/qml/Onboarding.qml:632
+#, kde-format
+msgid "Proton 10.0-4 is recommended. You can install Proton 10.0 in Steam; it is listed in the Library under Tools."
+msgstr "Proton 10.0-4 を推奨します。Proton 10.0 は Steam のライブラリの「ツール」からインストールできます。"
+
+#: src/atmora/qml/Onboarding.qml:641
+#, kde-format
+msgid "Skyrim uses Atmora's compatibility tool. If Steam was closed for this, start it again now."
+msgstr "Skyrim は Atmora の互換性ツールを使用しています。このために Steam を終了した場合は、ここで Steam を再起動してください。"
+
+#: src/atmora/qml/Onboarding.qml:642
+#, kde-format
+msgid "Close Steam, then click Set Up Steam to install Atmora's compatibility tool and select it for Skyrim."
+msgstr "Steam を終了してから「Steam を設定」をクリックすると、Atmora の互換性ツールをインストールして Skyrim に設定します。"
+
+#: src/atmora/qml/Onboarding.qml:647
+#, kde-format
+msgctxt "@action:button"
+msgid "Set Up Steam"
+msgstr "Steam を設定"
+
+#: src/atmora/qml/Onboarding.qml:662
+#, kde-format
+msgid "Skyrim's Proton prefix exists."
+msgstr "Skyrim の Proton プレフィックスは作成済みです。"
+
+#: src/atmora/qml/Onboarding.qml:663
+#, kde-format
+msgid "Waiting for Proton to create the prefix. When the Skyrim launcher opens, close it."
+msgstr "Proton がプレフィックスを作成するのを待っています。Skyrim ランチャーが開いたら閉じてください。"
+
+#: src/atmora/qml/Onboarding.qml:664
+#, kde-format
+msgid "Skyrim has no Proton prefix yet. With Steam running, click Create Prefix: Steam starts the Skyrim launcher once with this Proton version, which creates the prefix. Close the launcher when it opens."
+msgstr "Skyrim の Proton プレフィックスはまだありません。Steam を起動した状態で「プレフィックスを作成」をクリックすると、Steam がこの Proton で Skyrim ランチャーを一度起動し、プレフィックスが作成されます。ランチャーが開いたら閉じてください。"
+
+#: src/atmora/qml/Onboarding.qml:668
+#, kde-format
+msgctxt "@action:button"
+msgid "Create Prefix"
+msgstr "プレフィックスを作成"
+
+#: src/atmora/qml/Onboarding.qml:696
+#, kde-format
+msgid "Customize the name for this %1 instance."
+msgstr "この %1 インスタンスの名前を設定してください。"
+
+#: src/atmora/qml/Onboarding.qml:706
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Instance name:"
+msgstr "インスタンス名:"
+
+#: src/atmora/qml/Onboarding.qml:733
+#, kde-format
+msgid "Configure your profile settings."
+msgstr "プロファイルの設定を行ってください。"
+
+#: src/atmora/qml/Onboarding.qml:737
+#, kde-format
+msgctxt "@option:check"
+msgid "Use profile-specific game INI files"
+msgstr "プロファイルごとのゲーム INI ファイルを使用する"
+
+#: src/atmora/qml/Onboarding.qml:742
+#, kde-format
+msgctxt "@option:check"
+msgid "Use profile-specific save games"
+msgstr "プロファイルごとのセーブデータを使用する"
+
+#: src/atmora/qml/Onboarding.qml:747
+#, kde-format
+msgctxt "@option:check"
+msgid "Automatic archive invalidation"
+msgstr "アーカイブの自動無効化"
+
+#: src/atmora/qml/Onboarding.qml:762
+#, kde-format
+msgid "Select a folder where the data should be stored."
+msgstr "データを保存するフォルダーを選択してください。"
+
+#: src/atmora/qml/Onboarding.qml:768
+#, kde-format
+msgid "This includes downloads, mods, profiles and overwrite for your %1 instance. If there is enough space on this drive, you should use the default folder."
+msgstr "%1 インスタンスのダウンロード、Mod、プロファイル、overwrite が保存されます。このドライブに十分な空き容量がある場合は、既定のフォルダーを使用してください。"
+
+#: src/atmora/qml/Onboarding.qml:775
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Base directory:"
+msgstr "ベースディレクトリ:"
+
+#: src/atmora/qml/Onboarding.qml:775
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Location:"
+msgstr "場所:"
+
+#: src/atmora/qml/Onboarding.qml:777
+#, kde-format
+msgctxt "@title:window"
+msgid "Select the base directory"
+msgstr "ベースディレクトリを選択"
+
+#: src/atmora/qml/Onboarding.qml:785
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Downloads:"
+msgstr "ダウンロード:"
+
+#: src/atmora/qml/Onboarding.qml:788
+#, kde-format
+msgctxt "@title:window"
+msgid "Select the downloads folder"
+msgstr "ダウンロードフォルダーを選択"
+
+#: src/atmora/qml/Onboarding.qml:793
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Mods:"
+msgstr "Mod:"
+
+#: src/atmora/qml/Onboarding.qml:796
+#, kde-format
+msgctxt "@title:window"
+msgid "Select the mods folder"
+msgstr "Mod フォルダーを選択"
+
+#: src/atmora/qml/Onboarding.qml:801
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Profiles:"
+msgstr "プロファイル:"
+
+#: src/atmora/qml/Onboarding.qml:804
+#, kde-format
+msgctxt "@title:window"
+msgid "Select the profiles folder"
+msgstr "プロファイルフォルダーを選択"
+
+#: src/atmora/qml/Onboarding.qml:809
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Overwrite:"
+msgstr "Overwrite:"
+
+#: src/atmora/qml/Onboarding.qml:812
+#, kde-format
+msgctxt "@title:window"
+msgid "Select the overwrite folder"
+msgstr "Overwrite フォルダーを選択"
+
+#: src/atmora/qml/Onboarding.qml:823
+#, kde-format
+msgid "Use %BASE_DIR% to refer to the base directory."
+msgstr "ベースディレクトリを参照するには %BASE_DIR% を使用します。"
+
+#: src/atmora/qml/Onboarding.qml:830
+#, kde-format
+msgid "Warning: This folder already exists."
+msgstr "警告: このフォルダーは既に存在します。"
+
+#: src/atmora/qml/Onboarding.qml:834
+#, kde-format
+msgctxt "@option:check"
+msgid "Show advanced options"
+msgstr "詳細オプションを表示"
+
+#: src/atmora/qml/Onboarding.qml:849
+#, kde-format
+msgid "Link Atmora with your Nexus Mods account."
+msgstr "Atmora を Nexus Mods アカウントと連携します。"
+
+#: src/atmora/qml/Onboarding.qml:866
+#, kde-format
+msgid "The instance is about to be created. Review the information below and press Finish."
+msgstr "インスタンスを作成します。以下の内容を確認して「完了」を押してください。"
+
+#: src/atmora/qml/Onboarding.qml:882
+#, kde-format
+msgid "Instance name: %1"
+msgstr "インスタンス名: %1"
+
+#: src/atmora/qml/Onboarding.qml:883
+#, kde-format
+msgid "Instance location: %1"
+msgstr "インスタンスの場所: %1"
+
+#: src/atmora/qml/Onboarding.qml:885
+#, kde-format
+msgid "Game: %1"
+msgstr "ゲーム: %1"
+
+#: src/atmora/qml/Onboarding.qml:886
+#, kde-format
+msgid "Game location: %1"
+msgstr "ゲームの場所: %1"
+
+#: src/atmora/qml/Onboarding.qml:887
+#, kde-format
+msgid "Proton: %1"
+msgstr "Proton: %1"
+
+#: src/atmora/qml/Onboarding.qml:889
+#, kde-format
+msgid "Profile settings:"
+msgstr "プロファイル設定:"
+
+#: src/atmora/qml/Onboarding.qml:890
+#, kde-format
+msgid "Use profile-specific game INI files: %1"
+msgstr "プロファイルごとのゲーム INI ファイル: %1"
+
+#: src/atmora/qml/Onboarding.qml:891
+#, kde-format
+msgid "Use profile-specific save games: %1"
+msgstr "プロファイルごとのセーブデータ: %1"
+
+#: src/atmora/qml/Onboarding.qml:892
+#, kde-format
+msgid "Automatic archive invalidation: %1"
+msgstr "アーカイブの自動無効化: %1"
+
+#: src/atmora/qml/Onboarding.qml:894
+#, kde-format
+msgid "Paths:"
+msgstr "パス:"
+
+#: src/atmora/qml/Onboarding.qml:895
+#, kde-format
+msgid "Base directory: %1"
+msgstr "ベースディレクトリ: %1"
+
+#: src/atmora/qml/Onboarding.qml:896
+#, kde-format
+msgid "Downloads: %1"
+msgstr "ダウンロード: %1"
+
+#: src/atmora/qml/Onboarding.qml:897
+#, kde-format
+msgid "Mods: %1"
+msgstr "Mod: %1"
+
+#: src/atmora/qml/Onboarding.qml:898
+#, kde-format
+msgid "Profiles: %1"
+msgstr "プロファイル: %1"
+
+#: src/atmora/qml/Onboarding.qml:899
+#, kde-format
+msgid "Overwrite: %1"
+msgstr "Overwrite: %1"
+
+#: src/atmora/qml/PluginsPane.qml:24
+#, kde-format
+msgctxt "@action:button"
+msgid "Sorting with LOOT…"
+msgstr ""
+
+#: src/atmora/qml/PluginsPane.qml:24
+#, kde-format
+msgctxt "@action:button"
+msgid "Sort with LOOT"
+msgstr ""
+
+#: src/atmora/qml/PluginsPane.qml:28
+#, kde-format
+msgid "Mounts the mods, has LOOT sort the load order of the enabled plugins and save it, and unmounts them again. Needs LOOT, e.g. from Flathub (io.github.loot.loot)."
+msgstr ""
+
+#: src/atmora/qml/PluginsPane.qml:43
+#, kde-format
+msgid "Drag plugins to change the load order."
+msgstr ""
+
+#: src/atmora/qml/PluginsPane.qml:53
+#, kde-format
+msgid "%1 enabled plugin needs masters that are not enabled or not installed. The game will not load it, or crash. Install and enable the missing masters, or disable the plugin's mod."
+msgid_plural "%1 enabled plugins need masters that are not enabled or not installed. The game will not load them, or crash. Install and enable the missing masters, or disable the plugins' mods."
+msgstr[0] ""
+
+#: src/atmora/qml/PluginsPane.qml:80
+#, kde-format
+msgid "No plugins found"
+msgstr "プラグインが見つかりません"
+
+#: src/atmora/qml/PluginsPane.qml:132
+#, kde-format
+msgid "Missing masters: %1"
+msgstr ""
+
+#: src/atmora/qml/PluginsPane.qml:143
+#, kde-format
+msgid "Always loaded by the game"
+msgstr "ゲームが常に読み込みます"
+
+#: src/atmora/qml/ProfilesDialog.qml:12
+#, fuzzy, kde-format
+msgctxt "@title:window"
+msgid "Profiles"
+msgstr "プロファイル:"
+
+#: src/atmora/qml/ProfilesDialog.qml:31
+#, kde-format
+msgid "Each profile has its own mod list (which mods are enabled, and their priorities) and plugin load order. Installed mods are shared."
+msgstr ""
+
+#: src/atmora/qml/ProfilesDialog.qml:39
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "New profile name"
+msgstr ""
+
+#: src/atmora/qml/ProfilesDialog.qml:42
+#, fuzzy, kde-format
+msgctxt "@action:button"
+msgid "Create Empty"
+msgstr "プレフィックスを作成"
+
+#: src/atmora/qml/ProfilesDialog.qml:45
+#, kde-format
+msgid "A profile with every mod disabled."
+msgstr ""
+
+#: src/atmora/qml/ProfilesDialog.qml:55
+#, kde-format
+msgctxt "@action:button"
+msgid "Copy Current"
+msgstr ""
+
+#: src/atmora/qml/ProfilesDialog.qml:58
+#, kde-format
+msgid "A copy of %1's mod list and load order."
+msgstr ""
+
+#: src/atmora/qml/ProfilesDialog.qml:101
+#, kde-format
+msgctxt "@item profile name"
+msgid "%1 (current)"
+msgstr ""
+
+#: src/atmora/qml/ProfilesDialog.qml:116
+#, fuzzy, kde-format
+msgctxt "@action:button"
+msgid "Rename Profile"
+msgstr "プロファイル:"
+
+#: src/atmora/qml/ProfilesDialog.qml:129
+#, kde-format
+msgctxt "@action:button"
+msgid "Move Profile to Trash"
+msgstr ""
+
+#: src/atmora/qml/SavesPane.qml:36
+#, kde-format
+msgctxt "@action:button"
+msgid "Refresh"
+msgstr ""
+
+#: src/atmora/qml/SavesPane.qml:56
+#, fuzzy, kde-format
+msgctxt "@action:button"
+msgid "Open Saves Folder"
+msgstr "Nexus Mods を開く"
+
+#: src/atmora/qml/SavesPane.qml:78
+#, fuzzy, kde-format
+msgid "No saves found"
+msgstr "プラグインが見つかりません"
+
+#: src/atmora/qml/SavesPane.qml:98
+#, fuzzy, kde-format
+msgctxt "@info %1 player name, %2 level, %3 location"
+msgid "%1, level %2, %3"
+msgstr "%1 / %2、%3/s"
+
+#: src/atmora/qml/SavesPane.qml:105
+#, kde-format
+msgctxt "@info %1 date, %2 file name"
+msgid "%1 · %2"
+msgstr ""
+
+#: src/atmora/qml/SavesPane.qml:114
+#, kde-format
+msgid "Needs %1 plugin that is not enabled: %2"
+msgid_plural "Needs %1 plugins that are not enabled: %2"
+msgstr[0] ""
+
+#: src/atmora/qml/SavesPane.qml:123
+#, kde-format
+msgid "Loading this save without these plugins loses what they added to it."
+msgstr ""
+
+#: src/atmora/qml/SavesPane.qml:124
+#, kde-format
+msgid "All %1 plugin of this save is enabled."
+msgid_plural "All %1 plugins of this save are enabled."
+msgstr[0] ""
+
+#: src/atmora/appconfig.py:80
+msgctxt "@item:inlistbox"
+msgid "System default"
+msgstr "システムの既定"
+
+#: src/atmora/deploy.py:266
+#, fuzzy
+msgid "Create an instance before running a program."
+msgstr "Mod をダウンロードする前にインスタンスを作成してください。"
+
+#: src/atmora/deploy.py:268
+msgid "The game folder %1 does not exist."
+msgstr ""
+
+#
+#: src/atmora/deploy.py:276
+#, fuzzy
+msgid "Could not mount the mods in the game folder: %1"
+msgstr "SKSE をゲームフォルダーにコピーできませんでした: %1"
+
+#: src/atmora/deploy.py:280
+msgid "The mods were copied into the game folder because they are on a different drive, which takes long for many mods. Move the instance's base directory to the drive the game is on to mount instantly."
+msgstr ""
+
+#: src/atmora/downloads.py:191
+msgid "This is not a valid Nexus Mods download link."
+msgstr "有効な Nexus Mods のダウンロードリンクではありません。"
+
+#: src/atmora/downloads.py:193
+msgid "Mod %1, file %2"
+msgstr "Mod %1、ファイル %2"
+
+#: src/atmora/downloads.py:196
+msgid "This link is for %1, but Atmora only manages Skyrim."
+msgstr "このリンクは %1 用ですが、Atmora は Skyrim のみを管理します。"
+
+#: src/atmora/downloads.py:200
+msgid "Create an instance before downloading mods."
+msgstr "Mod をダウンロードする前にインスタンスを作成してください。"
+
+#
+#
+#: src/atmora/downloads.py:204
+msgid "Connect your Nexus Mods account first, from the menu's Nexus Mods Account item."
+msgstr "先にメニューの「Nexus Mods アカウント」から Nexus Mods アカウントを接続してください。"
+
+#: src/atmora/downloads.py:217
+msgid "Add Mod Archives"
+msgstr ""
+
+#: src/atmora/downloads.py:217
+#, fuzzy
+msgid "Archives (*.7z *.zip *.rar)"
+msgstr "アーカイブ (*.7z *.zip)"
+
+#: src/atmora/downloads.py:217 src/atmora/launcher.py:694
+msgid "All files (*)"
+msgstr ""
+
+#: src/atmora/downloads.py:244
+#, fuzzy
+msgid "Cannot read %1."
+msgstr "%1 を作成できませんでした。"
+
+#: src/atmora/downloads.py:249
+#, fuzzy
+msgid "Create an instance before adding mods."
+msgstr "Mod をダウンロードする前にインスタンスを作成してください。"
+
+#: src/atmora/downloads.py:254 src/atmora/downloads.py:393
+#: src/atmora/instancemanager.py:236
+msgid "Could not create the folder %1."
+msgstr "フォルダー %1 を作成できませんでした。"
+
+#
+#: src/atmora/downloads.py:261
+#, fuzzy
+msgid "Could not copy %1: %2"
+msgstr "%1 を展開できませんでした: %2"
+
+#
+#: src/atmora/downloads.py:290 src/atmora/installer.py:203
+#, fuzzy
+msgid "Could not read %1: %2"
+msgstr "%1 を展開できませんでした: %2"
+
+#
+#: src/atmora/downloads.py:306
+#, fuzzy
+msgid "Could not reach Nexus Mods: %1"
+msgstr "Nexus Mods に接続できませんでした: %1"
+
+#: src/atmora/downloads.py:317
+#, fuzzy
+msgid "Could not write %1: %2"
+msgstr "%1 に書き込めませんでした。"
+
+#: src/atmora/downloads.py:349 src/atmora/installer.py:608
+#: src/atmora/modlist.py:673
+#, fuzzy
+msgid "Could not move %1 to the trash."
+msgstr "フォルダー %1 を作成できませんでした。"
+
+#: src/atmora/downloads.py:368
+msgid "%1 %2"
+msgstr "%1 %2"
+
+#: src/atmora/downloads.py:381
+msgid "Nexus Mods refused the download: %1"
+msgstr "Nexus Mods がダウンロードを拒否しました: %1"
+
+#: src/atmora/downloads.py:387
+msgid "Nexus Mods returned no download location."
+msgstr "Nexus Mods からダウンロード先が返されませんでした。"
+
+#: src/atmora/downloads.py:407 src/atmora/downloads.py:533
+#: src/atmora/instancemanager.py:263 src/atmora/launcher.py:304
+msgid "Could not write %1."
+msgstr "%1 に書き込めませんでした。"
+
+#: src/atmora/downloads.py:509
+msgid "%1 of %2, %3/s"
+msgstr "%1 / %2、%3/s"
+
+#: src/atmora/downloads.py:511
+msgid "%1, %2/s"
+msgstr "%1、%2/s"
+
+#: src/atmora/downloads.py:526
+#, fuzzy
+msgid "%1 downloaded"
+msgstr "ダウンロード"
+
+#
+#
+#: src/atmora/downloads.py:530
+msgid "Could not download %1: %2"
+msgstr "%1 をダウンロードできませんでした: %2"
+
+#: src/atmora/filelist.py:99
+#, fuzzy
+msgid "Overridden by %1"
+msgstr "Overwrite: %1"
+
+#: src/atmora/filelist.py:101
+#, fuzzy
+msgid "Overrides %1"
+msgstr "Overwrite: %1"
+
+#: src/atmora/fomod.py:143
+msgid "The installer refers to the invalid path %1."
+msgstr ""
+
+#: src/atmora/fomod.py:246
+msgid "The installer's ModuleConfig.xml cannot be read: %1"
+msgstr ""
+
+#: src/atmora/gamefiles.py:79
+msgid "There is no backup called %1."
+msgstr ""
+
+#: src/atmora/gamefiles.py:117
+#, fuzzy
+msgid "The game's INI folder was not found."
+msgstr "ゲームのランチャーが見つかりませんでした。"
+
+#
+#: src/atmora/gamefiles.py:126
+#, fuzzy
+msgid "Could not save %1: %2"
+msgstr "%1 を展開できませんでした: %2"
+
+#: src/atmora/gamefiles.py:139
+#, fuzzy
+msgid "Could not create the backup: %1"
+msgstr "フォルダー %1 を作成できませんでした。"
+
+#
+#
+#: src/atmora/gamefiles.py:150
+#, fuzzy
+msgid "Could not restore the backup: %1"
+msgstr "API キーを保存できませんでした: %1"
+
+#: src/atmora/installer.py:188
+msgid "The installer refers to %1, which is not in the archive."
+msgstr ""
+
+#: src/atmora/installer.py:190
+msgid "The installer tries to install files outside the mod folder."
+msgstr ""
+
+#: src/atmora/installer.py:200
+msgid "bsdtar is needed to read archives but was not found. Install bsdtar: the libarchive-tools package on Debian and Ubuntu, bsdtar on Fedora and openSUSE, libarchive on Arch."
+msgstr ""
+
+#: src/atmora/installer.py:404
+#, fuzzy
+msgid "The mod name cannot be empty."
+msgstr "インスタンス名を空にすることはできません。"
+
+#: src/atmora/installer.py:406 src/atmora/installer.py:720
+#: src/atmora/instancemanager.py:183 src/atmora/modlist.py:191
+#: src/atmora/modlist.py:532 src/atmora/profiles.py:31
+msgid "The name contains invalid characters. It must be a valid folder name."
+msgstr "名前に無効な文字が含まれています。フォルダー名として有効な名前にしてください。"
+
+#: src/atmora/installer.py:473
+#, fuzzy
+msgid "Create an instance before installing mods."
+msgstr "Mod をダウンロードする前にインスタンスを作成してください。"
+
+#: src/atmora/installer.py:477
+msgid "bsdtar is needed to extract mods but was not found. Install bsdtar: the libarchive-tools package on Debian and Ubuntu, bsdtar on Fedora and openSUSE, libarchive on Arch."
+msgstr ""
+
+#
+#: src/atmora/installer.py:501 src/atmora/scriptextender.py:136
+msgid "Could not extract %1: %2"
+msgstr "%1 を展開できませんでした: %2"
+
+#
+#: src/atmora/installer.py:661
+#, fuzzy
+msgid "Could not install %1: %2"
+msgstr "%1 を展開できませんでした: %2"
+
+#: src/atmora/installer.py:696 src/atmora/installer.py:718
+#: src/atmora/launcher.py:662 src/atmora/modlist.py:592
+#: src/atmora/modlist.py:637
+#, fuzzy
+msgid "Create an instance first."
+msgstr "実行できるものがありません。先にインスタンスを作成してください。"
+
+#: src/atmora/installer.py:700 src/atmora/modlist.py:193
+msgid "There is no installed mod called %1."
+msgstr ""
+
+#: src/atmora/installer.py:723
+#, fuzzy
+msgid "The overwrite folder is empty."
+msgstr "Overwrite フォルダーを選択"
+
+#: src/atmora/installer.py:726 src/atmora/modlist.py:199
+msgid "There is already a mod called %1."
+msgstr ""
+
+#: src/atmora/instancemanager.py:181
+msgid "The instance name cannot be empty."
+msgstr "インスタンス名を空にすることはできません。"
+
+#: src/atmora/instancemanager.py:185
+msgid "There is already an instance with this name."
+msgstr "この名前のインスタンスは既に存在します。"
+
+#: src/atmora/instancemanager.py:225
+msgid "The base directory cannot be empty."
+msgstr "ベースディレクトリを空にすることはできません。"
+
+#: src/atmora/instancemanager.py:269
+msgid "Could not create %1."
+msgstr "%1 を作成できませんでした。"
+
+#
+#: src/atmora/launcher.py:259
+msgid "The selected Proton version is not installed. Install it in Steam first."
+msgstr "選択した Proton はインストールされていません。先に Steam でインストールしてください。"
+
+#: src/atmora/launcher.py:262
+msgid "The Steam Linux Runtime that %1 needs is not installed. Start any game with this Proton version in Steam once to install it."
+msgstr "%1 に必要な Steam Linux Runtime がインストールされていません。この Proton で Steam から任意のゲームを一度起動してインストールしてください。"
+
+#: src/atmora/launcher.py:296
+msgid "Steam is not running. Start Steam, then try again."
+msgstr "Steam が起動していません。Steam を起動してから、もう一度お試しください。"
+
+#: src/atmora/launcher.py:301
+msgid "Programs, folders and arguments cannot contain line breaks."
+msgstr ""
+
+#: src/atmora/launcher.py:310
+msgid "Could not reach Steam. Start Steam, then try again."
+msgstr "Steam に接続できませんでした。Steam を起動してから、もう一度お試しください。"
+
+#: src/atmora/launcher.py:387 src/atmora/launcher.py:538
+#: src/atmora/launcher.py:714
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: src/atmora/launcher.py:411
+msgid "%1 from %2: %3"
+msgstr ""
+
+#: src/atmora/launcher.py:411
+msgid "%1: %2"
+msgstr ""
+
+#: src/atmora/launcher.py:413
+msgid ""
+"SKSE could not load %1 plugin:\n"
+"%2\n"
+"This usually means the plugin does not support game version %3. Check its Nexus Mods page, or disable it."
+msgid_plural ""
+"SKSE could not load %1 plugins:\n"
+"%2\n"
+"This usually means the plugins do not support game version %3. Check their Nexus Mods pages, or disable them."
+msgstr[0] ""
+
+#: src/atmora/launcher.py:512
+msgid "Steam did not start %1. Check that Steam is running and that Skyrim uses Atmora's compatibility tool."
+msgstr "Steam は %1 を起動しませんでした。Steam が起動していること、Skyrim が Atmora の互換性ツールを使用していることを確認してください。"
+
+#: src/atmora/launcher.py:535
+msgid "SKSE"
+msgstr "SKSE"
+
+#: src/atmora/launcher.py:535
+msgid "Skyrim Launcher"
+msgstr "Skyrim ランチャー"
+
+#: src/atmora/launcher.py:535
+msgid "Skyrim"
+msgstr "Skyrim"
+
+#: src/atmora/launcher.py:605
+msgid "Nothing to run. Create an instance first."
+msgstr "実行できるものがありません。先にインスタンスを作成してください。"
+
+#: src/atmora/launcher.py:608 src/atmora/launcher.py:768
+msgid "This game was not installed through Steam."
+msgstr "このゲームは Steam でインストールされていません。"
+
+#: src/atmora/launcher.py:611
+msgid "Atmora's compatibility tool is not installed. Create the instance again to install it."
+msgstr "Atmora の互換性ツールがインストールされていません。インスタンスを作成し直してインストールしてください。"
+
+#: src/atmora/launcher.py:613
+msgid "Skyrim is not set to use Atmora's compatibility tool. In Steam, open Skyrim's Properties, then Compatibility, and select Atmora."
+msgstr "Skyrim は Atmora の互換性ツールを使用するよう設定されていません。Steam で Skyrim の「プロパティ」→「互換性」を開き、Atmora を選択してください。"
+
+#: src/atmora/launcher.py:629
+msgid "%1 does not exist."
+msgstr ""
+
+#: src/atmora/launcher.py:635
+msgid "%1 is not in the mounted mods. Enable the mod that contains it."
+msgstr ""
+
+#: src/atmora/launcher.py:660
+msgid "Choose the program to run."
+msgstr ""
+
+#: src/atmora/launcher.py:694
+msgid "Choose a Program"
+msgstr ""
+
+#: src/atmora/launcher.py:694
+msgid "Programs (*.exe *.bat *.cmd *.jar)"
+msgstr ""
+
+#: src/atmora/launcher.py:703
+msgid "Choose the Working Folder"
+msgstr ""
+
+#: src/atmora/launcher.py:755
+msgid "Set up Steam first."
+msgstr "先に Steam を設定してください。"
+
+#: src/atmora/launcher.py:758
+msgid "The game's launcher was not found."
+msgstr "ゲームのランチャーが見つかりませんでした。"
+
+#
+#
+#: src/atmora/launcher.py:778
+msgid "Close Steam once so Atmora can make Skyrim use its compatibility tool, then try again."
+msgstr "Atmora が Skyrim に互換性ツールを設定できるよう、一度 Steam を終了してから、もう一度お試しください。"
+
+#
+#: src/atmora/launcher.py:781
+msgid "Could not read Steam's settings: %1"
+msgstr "Steam の設定を読み込めませんでした: %1"
+
+#
+#
+#: src/atmora/launcher.py:783
+msgid "Could not change Steam's settings: %1"
+msgstr "Steam の設定を変更できませんでした: %1"
+
+#: src/atmora/loot.py:52
+msgid "LOOT is not installed. Install it from Flathub (io.github.loot.loot) or your distribution, then try again."
+msgstr ""
+
+#: src/atmora/loot.py:55
+msgid "LOOT does not support this game."
+msgstr ""
+
+#
+#: src/atmora/loot.py:67
+#, fuzzy
+msgid "Could not start LOOT: %1"
+msgstr "%1 を展開できませんでした: %2"
+
+#: src/atmora/loot.py:72
+msgid "LOOT could not sort the load order (exit code %1). %2"
+msgstr ""
+
+#: src/atmora/loot.py:78
+msgid "LOOT did not change the load order. If its window showed an error (e.g. missing masters), fix that and sort again; otherwise the order was already sorted."
+msgstr ""
+
+#: src/atmora/main.py:37
+msgctxt "@title"
+msgid "Atmora"
+msgstr "Atmora"
+
+#: src/atmora/main.py:40
+msgid "A KDE application"
+msgstr "KDE アプリケーション"
+
+#: src/atmora/main.py:47
+msgctxt "@info:credit"
+msgid "Jason Javandel"
+msgstr "Jason Javandel"
+
+#: src/atmora/main.py:48
+msgctxt "@info:credit"
+msgid "Developer"
+msgstr "開発者"
+
+#: src/atmora/main.py:63
+msgid "© 2026 Jason Javandel"
+msgstr "© 2026 Jason Javandel"
+
+#: src/atmora/main.py:153
+msgid "Atmora runs from Steam. Start Steam and press Play for Skyrim to open Atmora."
+msgstr "Atmora は Steam から起動します。Steam を起動し、Skyrim の「プレイ」を押して Atmora を開いてください。"
+
+#: src/atmora/modlist.py:136
+#, fuzzy
+msgid "Overwrite"
+msgstr "Overwrite:"
+
+#: src/atmora/modlist.py:138
+#, fuzzy
+msgctxt "@item %1 mod name, %2 archive file name"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#
+#: src/atmora/modlist.py:212 src/atmora/modlist.py:660
+#, fuzzy
+msgid "Could not rename %1: %2"
+msgstr "%1 を展開できませんでした: %2"
+
+#: src/atmora/modlist.py:534
+#, fuzzy
+msgid "There is already a separator called %1."
+msgstr "この名前のインスタンスは既に存在します。"
+
+#: src/atmora/modlist.py:594
+msgid "The mods are mounted. Run something and let it exit, or restart Atmora, before renaming mods."
+msgstr ""
+
+#: src/atmora/modlist.py:620 src/atmora/modlist.py:652
+#: src/atmora/modlist.py:669
+#, fuzzy
+msgid "There is no profile called %1."
+msgstr "この名前のインスタンスは既に存在します。"
+
+#: src/atmora/modlist.py:626
+#, fuzzy
+msgid "Could not switch to %1: %2"
+msgstr "%1 に書き込めませんでした。"
+
+#: src/atmora/modlist.py:645
+#, fuzzy
+msgid "Could not create the profile: %1"
+msgstr "フォルダー %1 を作成できませんでした。"
+
+#: src/atmora/modlist.py:671
+msgid "Switch to another profile before removing this one."
+msgstr ""
+
+#
+#: src/atmora/nexus.py:238
+msgid "Could not connect to Nexus Mods: %1"
+msgstr "Nexus Mods に接続できませんでした: %1"
+
+#
+#
+#: src/atmora/nexus.py:244
+msgid "Could not save the API key: %1"
+msgstr "API キーを保存できませんでした: %1"
+
+#: src/atmora/nexus.py:247
+msgid "%1 (Premium)"
+msgstr "%1 (Premium)"
+
+#: src/atmora/profiles.py:33
+#, fuzzy
+msgid "There is already a profile called %1."
+msgstr "この名前のインスタンスは既に存在します。"
+
+#: src/atmora/scriptextender.py:130
+msgid "bsdtar is needed to extract SKSE but was not found. Install bsdtar: the libarchive-tools package on Debian and Ubuntu, bsdtar on Fedora and openSUSE, libarchive on Arch."
+msgstr ""
+
+#: src/atmora/scriptextender.py:143
+msgid "This archive does not contain %1."
+msgstr "このアーカイブには %1 が含まれていません。"
+
+#: src/atmora/scriptextender.py:146
+msgid "This SKSE archive does not support game version %1."
+msgstr "この SKSE アーカイブはゲームバージョン %1 に対応していません。"
+
+#
+#: src/atmora/scriptextender.py:155
+msgid "Could not copy SKSE into the game folder: %1"
+msgstr "SKSE をゲームフォルダーにコピーできませんでした: %1"
+
+#: src/atmora/scriptextender.py:218
+msgid "SKSE for game version %1 cannot be downloaded automatically."
+msgstr "ゲームバージョン %1 用の SKSE は自動でダウンロードできません。"
+
+#
+#: src/atmora/scriptextender.py:236
+msgid "Could not download SKSE: %1"
+msgstr "SKSE をダウンロードできませんでした: %1"
+
+#: src/atmora/updates.py:100
+msgid "Updates were checked recently. To go easy on Nexus Mods, check again in %1 minute."
+msgid_plural "Updates were checked recently. To go easy on Nexus Mods, check again in %1 minutes."
+msgstr[0] ""
+
+#: src/atmora/updates.py:110
+msgid "None of the installed mods is known on Nexus Mods. Mods are known when downloaded from Nexus Mods or when their archive was found there."
+msgstr ""
+
+#: src/atmora/updates.py:129
+#, fuzzy
+msgid "Could not check for updates: %1"
+msgstr "%1 を作成できませんでした。"
+
+#: src/atmora/updates.py:152
+msgid "%1 mod has an update."
+msgid_plural "%1 mods have updates."
+msgstr[0] ""
+
+#: src/atmora/updates.py:152
+msgid "All mods known on Nexus Mods are up to date."
+msgstr ""
+
+#, fuzzy, kde-format
+#~ msgctxt "@item:inlistbox download status"
+#~ msgid "Not installed"
+#~ msgstr "Mod はインストールされていません"
+
+#, kde-format
+#~ msgctxt "@info:status"
+#~ msgid "Finished"
+#~ msgstr "完了"
+
+#, fuzzy, kde-format
+#~ msgctxt "@action:button"
+#~ msgid "Lower Priority"
+#~ msgstr "優先度"
+
+#, fuzzy, kde-format
+#~ msgctxt "@action:button"
+#~ msgid "Higher Priority"
+#~ msgstr "優先度"
+
+#, fuzzy
+#~ msgid "bsdtar is needed to read archives but was not found. Install libarchive."
+#~ msgstr "SKSE の展開には bsdtar が必要ですが、見つかりませんでした。libarchive をインストールしてください。"
+
+#, fuzzy
+#~ msgid "bsdtar is needed to extract mods but was not found. Install libarchive."
+#~ msgstr "SKSE の展開には bsdtar が必要ですが、見つかりませんでした。libarchive をインストールしてください。"
+
+#~ msgid "bsdtar is needed to extract SKSE but was not found. Install libarchive."
+#~ msgstr "SKSE の展開には bsdtar が必要ですが、見つかりませんでした。libarchive をインストールしてください。"
+
+#, kde-format
+#~ msgid "Atmora cannot access this Steam library, so games in it are not listed:<br>%2<br>To allow access, run the command below and restart Atmora."
+#~ msgid_plural "Atmora cannot access these Steam libraries, so games in them are not listed:<br>%2<br>To allow access, run the command below and restart Atmora."
+#~ msgstr[0] "Atmora は次の Steam ライブラリにアクセスできないため、そのゲームは表示されません:<br>%2<br>アクセスを許可するには、以下のコマンドを実行して Atmora を再起動してください。"
